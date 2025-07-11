@@ -290,5 +290,5 @@ Licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 ## Author
 
 Developed by **Rostyslav Udovenko**  
-📧 Contact: [rostyslav.udovenko@gmail.com](mailto:rostyslav.udovenko@gmail.com)  
-🔗 GitHub: [github.com/mrlnxiii](https://github.com/mrlnxiii)
+Contact: [rostyslav.udovenko@gmail.com](mailto:rostyslav.udovenko@gmail.com)  
+GitHub: [github.com/mrlnxiii](https://github.com/mrlnxiii)
